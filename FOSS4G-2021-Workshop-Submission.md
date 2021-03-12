@@ -1,4 +1,4 @@
-# FOSS4G 2021 Presentation Submission
+# FOSS4G 2021 Workshop Submission
 
 ## Proposal Title
 Doing Geospatial with Python
