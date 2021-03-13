@@ -13,4 +13,10 @@ The workshop is provided using the Jupyter Notebook environment with Python 3.
 
 ## Authors
 
-Tom Kralidis, Angelos Tzotsos, Francesco Bartoli, Jachym Cepicky, Just van den Broecke, Paul van Genuchten, Luís Moreira de Sousa
+- Tom Kralidis (OSGeo tomkralidis@gmail.com)
+- Francesco Bartoli (Geobeyond Srl francesco.bartoli@geobeyond.it)
+- Angelos Tzotsos (Open Source Geospatial Foundation tzotsos@gmail.com)
+- Just van den Broecke (Just Objects B.V. justb4@gmail.com)
+- Paul van Genuchten (GeoCat B.V. paul.vangenuchten@geocat.net)
+- Jachym Cepicky
+- Luís Moreira de Sousa
