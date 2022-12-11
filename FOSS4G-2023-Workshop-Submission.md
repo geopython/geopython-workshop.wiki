@@ -19,4 +19,4 @@ The workshop is provided using the Jupyter Notebook environment with Python 3.
 - Just van den Broecke (Just Objects B.V. justb4@gmail.com)
 - Paul van Genuchten (GeoCat B.V. paul.vangenuchten@isric.org)
 - Luís Moreira de Sousa (ISRIC - World Soil Information luis.de.sousa@protonmail.ch)
-- Krishna Lodha (TBD email)
+- Krishna Lodha (me@krishnaglodha.com)
