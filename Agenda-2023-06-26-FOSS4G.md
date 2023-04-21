@@ -1,3 +1,5 @@
+https://talks.osgeo.org/foss4g-2023-workshop/talk/ZS7R93/
+
 Draft schedule/timing (time zone is in CEST):
 
 - 9:30: team to convene to setup and ensure no technical issues
