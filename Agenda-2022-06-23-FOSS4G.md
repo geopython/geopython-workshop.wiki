@@ -4,15 +4,15 @@ Date/time/Location: [2023-06-26, 9:00-13:00 (Europe/Tirane), Room 9](https://tal
 - **9:00: start, welcome, workshop team introductions, schedule**
 - 9:10
   - Section 1. Introduction: @tomkralidis et. al.
-  - Section 2. Geometry:  @justb4 @krishnaglodha 
+  - Section 2. Geometry: @justb4 @kalxas
   - Section 3. Projections: @ldesousa @justb4 
-  - Section 4. Vector data: @justb4 @krishnaglodha 
+  - Section 4. Vector data: @justb4 @kalxas
 - **10:30: 10 minute break**
 - 10:40 
   - Section 5. Raster data: @ldesousa - @francbartoli 
-  - Section 6. Data analysis: @francbartoli @krishnaglodha 
-  - Section 7. Visualization: @krishnaglodha @justb4 
-  - Section 8. Metadata: @tomkralidis @ldesousa
+  - Section 6. Data analysis: @francbartoli @ldesousa
+  - Section 7. Visualization: @justb4 @kalxas (TBC)
+  - Section 8. Metadata: @tomkralidis @kalxas
 - **12:00: 10 minute break**
 - 12:10
   - Section 9. Publishing: @tomkralidis @justb4 
