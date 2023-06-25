@@ -15,7 +15,7 @@ Date/time/Location: [2023-06-26, 9:00-13:00 (Europe/Tirane), Room 9](https://tal
   - Section 8. Metadata: @tomkralidis @kalxas
 - **12:00: 10 minute break**
 - 12:10
-  - Section 9. Publishing: @tomkralidis @justb4 
+  - ~Section 9. Publishing: @tomkralidis @justb4~ 
   - Section 10. Remote data: @justb4 @francbartoli 
   - Section 11. Emerging technology and trends: @tomkralidis @francbartoli 
   - Section 12. Conclusion: @tomkralidis et. al.
