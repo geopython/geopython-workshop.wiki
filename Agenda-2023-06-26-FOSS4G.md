@@ -15,7 +15,7 @@ Draft schedule/timing (time zone is in CEST):
   - Section 6. Data analysis: @francbartoli @ldesousa 
   - Section 7. Visualization: @justb4 @kalxas 
   - Section 8. Metadata: @tomkralidis @kalxas
-- **11:00: 10 minute break**
+- **12:00: 10 minute break**
 - 12:10
   - ~Section 9. Publishing: @tomkralidis @justb4~
   - Section 10. Remote data: @justb4 @francbartoli 
