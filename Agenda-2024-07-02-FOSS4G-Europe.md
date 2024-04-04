@@ -13,7 +13,7 @@ Draft schedule/timing (time zone is in EEST):
 - 15:40
   - Section 5. Raster data: TBD
   - Section 6. Data analysis: TBD
-  - Section 7. Visualization: TBD
+  - Section 7. Visualization: TBD @justb4
   - Section 8. Metadata: @tomkralidis
 - **17:00: 10 minute break**
 - 17:10
