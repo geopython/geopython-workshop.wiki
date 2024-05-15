@@ -2,6 +2,8 @@ https://talks.osgeo.org/foss4g-europe-2024-workshops/talk/NTYN7P/
 
 Draft schedule/timing (time zone is in EEST):
 
+> Note: first name of section is lead
+
 - 13:30: team to convene to setup and ensure no technical issues
 - **14:00: start, welcome, workshop team introductions, schedule**
 - 14:10
