@@ -8,12 +8,12 @@ Draft schedule/timing (time zone is in EEST):
 - **14:00: start, welcome, workshop team introductions, schedule**
 - 14:10
   - Section 1. Introduction: @tomkralidis et. al.
-  - Section 2. Geometry: @justb4 TBD
-  - Section 3. Projections: @ldesousa TBD
+  - Section 2. Geometry: @justb4 @pvgenuchten
+  - Section 3. Projections: @ldesousa @pvgenuchten
   - Section 4. Vector data: @justb4 @krishaglodha
 - **15:30: 10 minute break**
 - 15:40
-  - Section 5. Raster data: @ldesousa TBD
+  - Section 5. Raster data: @ldesousa @pvgenuchten
   - Section 6. Data analysis: @krishaglodha @ldesousa
   - Section 7. Visualization: @krishaglodha @justb4
   - Section 8. Metadata: @tomkralidis @ldesousa
