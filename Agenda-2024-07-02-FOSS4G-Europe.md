@@ -20,7 +20,7 @@ Draft schedule/timing (time zone is in EEST):
 - **17:00: 10 minute break**
 - 17:10
   - ~Section 9. Publishing: TBD~
-  - Section 10. Remote data: @justb4 TBD
+  - Section 10. Remote data: @justb4 @tomkralidis
   - Section 11. Emerging technology and trends: @tomkralidis @ldesousa
   - Section 12. Conclusion: @tomkralidis et. al.
 - **18:00: close**
