@@ -11,8 +11,8 @@ Draft schedule/timing (time zone is in EEST):
   - Section 2. Geometry: @justb4 @pvgenuchten
   - Section 3. Projections: @ldesousa @pvgenuchten
   - Section 4. Vector data: @justb4 @krishaglodha
-- **15:30: 10 minute break**
-- 15:40
+- **15:45: 15 minute break**
+- 16:00
   - Section 5. Raster data: @ldesousa @pvgenuchten
   - Section 6. Data analysis: @krishaglodha @ldesousa
   - Section 7. Visualization: @krishaglodha @justb4
