@@ -8,10 +8,10 @@ Date/time/Location: TBD
   - Section 1. Introduction: @tomkralidis et. al.
   - Section 2. Geometry: @tomkralidis @PascalLike
   - Section 3. Projections: @PascalLike @tomkralidis
-  - Section 4. Vector data: @PascalLike @krishaglodha - * Is Krishna participating in the WS?*
+  - Section 4. Vector data: @PascalLike @webb-ben
 - **15:45: 15 minute break**
 - 16:00
-  - Section 5. Raster data: @tomkralidis @pvgenuchten
+  - Section 5. Raster data: @tomkralidis @webb-ben
   - Section 6. Data analysis: @webb-ben @doublebyte1
   - Section 7. Visualization: @doublebyte1
   - Section 8. Metadata: @tomkralidis @PascalLike
