@@ -1,6 +1,4 @@
-https://talks.osgeo.org/foss4g-europe-2024-workshops/talk/NTYN7P/
-
-Draft schedule/timing (time zone is in EEST):
+Date/time/Location: TBD
 
 > Note: first name of section is lead
 
