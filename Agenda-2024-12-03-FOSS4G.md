@@ -10,7 +10,7 @@ Draft schedule/timing (time zone is in EEST):
   - Section 1. Introduction: @tomkralidis et. al.
   - Section 2. Geometry: @tomkralidis @PascalLike
   - Section 3. Projections: @PascalLike @tomkralidis
-  - Section 4. Vector data: @PascalLike @krishaglodha
+  - Section 4. Vector data: @PascalLike @krishaglodha - * Is Krishna participating in the WS?*
 - **15:45: 15 minute break**
 - 16:00
   - Section 5. Raster data: @tomkralidis @pvgenuchten
