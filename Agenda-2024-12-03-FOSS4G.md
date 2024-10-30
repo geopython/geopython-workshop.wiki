@@ -12,7 +12,7 @@ Date/time/Location: TBD
 - **15:45: 15 minute break**
 - 16:00
   - Section 5. Raster data: @tomkralidis @pvgenuchten
-  - Section 6. Data analysis: @doublebyte1 @webb-ben
+  - Section 6. Data analysis: @webb-ben @doublebyte1
   - Section 7. Visualization: @doublebyte1
   - Section 8. Metadata: @tomkralidis @PascalLike
 - **17:00: 10 minute break**
