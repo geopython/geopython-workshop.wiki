@@ -1,4 +1,4 @@
-Date/time/Location: TBD
+Date/time/Location: [2024-12-02, 14:00–18:00 (America/Belém), Room River Guamá](https://talks.osgeo.org/foss4g-2024-workshop/talk/MFMYWS)
 
 > Note: first name of section is lead
 
