@@ -4,7 +4,8 @@ Date/time/Location: [2024-12-02, 14:00–18:00 (America/Belém), Room River Guam
 
 - 13:30: team to convene to setup and ensure no technical issues
 - **14:00: start, welcome, workshop team introductions, schedule**
-- 14:10
+- 14:05: workshop setup (Docker, workshop download)
+- 14:25:
   - Section 1. Introduction: @tomkralidis et. al.
   - Section 2. Geometry: @tomkralidis @PascalLike
   - Section 3. Projections: @PascalLike @tomkralidis
