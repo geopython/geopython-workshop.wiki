@@ -13,7 +13,7 @@ Date/time/Location: [2024-12-02, 14:00–18:00 (America/Belém), Room River Guam
 - 16:00
   - Section 5. Raster data: @tomkralidis @webb-ben
   - Section 6. Data analysis: @webb-ben @doublebyte1
-  - Section 7. Visualization: @doublebyte1
+  - Section 7. Visualization: @doublebyte1 @PascalLike
   - Section 8. Metadata: @tomkralidis @PascalLike
 - **17:00: 10 minute break**
 - 17:10
