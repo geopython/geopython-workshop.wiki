@@ -54,3 +54,10 @@ docker compose pull
 Thank you and see you at the workshop!
 
 Doing Geospatial in Python workshop team FOSS4G Europe 2025
+
+## Team
+
+- Tom
+- Paul
+- Luís
+- Seth
