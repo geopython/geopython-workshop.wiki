@@ -15,7 +15,7 @@ Date/time/Location: [2025-07-15, 09:00-13:00 (Europe/Sarajevo), Room PA11](https
   - Section 5. Raster data: TBD
   - Section 6. Data analysis: TBD
   - Section 7. Visualization: TBD
-  - Section 8. Metadata: TBD
+  - Section 8. Metadata: @tomkralidis @pvgenuchten
 - **17:00: 10 minute break**
 - 12:10
   - ~Section 9. Publishing: TBD~
