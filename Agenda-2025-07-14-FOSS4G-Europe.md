@@ -3,24 +3,24 @@ Date/time/Location: [2025-07-15, 09:00-13:00 (Europe/Sarajevo), Room PA11](https
 > Note: first name of section is lead
 
 - 8:30: team to convene to setup and ensure no technical issues
-- **19:00: start, welcome, workshop team introductions, schedule**
+- **9:00: start, welcome, workshop team introductions, schedule**
 - 9:05: workshop setup (Docker, workshop download)
 - 9:25:
   - Section 1. Introduction: @tomkralidis et. al.
-  - Section 2. Geometry: TBD
-  - Section 3. Projections: TBD
-  - Section 4. Vector data: TBD
-- **15:45: 15 minute break**
+  - Section 2. Geometry: @justb4 @geographika
+  - Section 3. Projections: @ldesousa @justb4
+  - Section 4. Vector data: @justb4 @geographka
+- **10:45: 15 minute break**
 - 11:00
-  - Section 5. Raster data: TBD
-  - Section 6. Data analysis: TBD
-  - Section 7. Visualization: TBD
+  - Section 5. Raster data: @ldesousa @pvgenuchten
+  - Section 6. Data analysis: @tomkralidis @pvgenuchten
+  - Section 7. Visualization: @pvgenuchten @tomkralidis
   - Section 8. Metadata: @tomkralidis @pvgenuchten
-- **17:00: 10 minute break**
+- **12:00: 10 minute break**
 - 12:10
   - ~Section 9. Publishing: TBD~
-  - Section 10. Remote data: TBD
-  - Section 11. Emerging technology and trends: TBD
+  - Section 10. Remote data: @geographika @pvgenuchten
+  - Section 11. Emerging technology and trends: @tomkralidis
   - Section 12. Conclusion: @tomkralidis et. al.
 - **13:00: close**
 
