@@ -1,4 +1,4 @@
-Date/time/Location: [2025-07-15, 09:00-13:00 (Europe/Sarajevo), Room PA11](https://talks.osgeo.org/foss4g-europe-2025-workshops/talk/9JK3TC)
+Date/time/Location: [2025-07-14, 09:00-13:00 (Europe/Sarajevo), Room PA11](https://talks.osgeo.org/foss4g-europe-2025-workshops/talk/9JK3TC)
 
 > Note: first name of section is lead
 
