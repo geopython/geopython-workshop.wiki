@@ -1,5 +1,6 @@
 ## Welcome to the Doing geospatial in Python wiki!
 
+- [FOSS4G 2025 agenda](Agenda-2025-11-17-FOSS4G)
 - [FOSS4G Europe 2025 agenda](Agenda-2025-07-14-FOSS4G-Europe)
 - [FOSS4G 2024 agenda](Agenda-2024-12-02-FOSS4G)
 - [FOSS4G Europe 2024 agenda](Agenda-2024-07-02-FOSS4G-Europe)
