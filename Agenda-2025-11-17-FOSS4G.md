@@ -1,4 +1,4 @@
-Date/time/Location: [2025-11-17, 13:30-16:30 (Pacific/Auckland), Room WF610](https://talks.osgeo.org/foss4g-2025/talk/XD8Z8K)
+Date/time/Location: [2025-11-17, 13:30-17:00 (Pacific/Auckland), Room WF610](https://talks.osgeo.org/foss4g-2025/talk/XD8Z8K)
 
 - 13:00: team to convene to setup and ensure no technical issues
 - **13:30: start, welcome, workshop team introductions, schedule**
@@ -8,12 +8,11 @@ Date/time/Location: [2025-11-17, 13:30-16:30 (Pacific/Auckland), Room WF610](htt
   - Section 2. Geometry: TBD
   - Section 3. Projections: TBD
   - Section 4. Vector data: TBD
-- **14:45: 15 minute break**
   - Section 5. Raster data: TBD
   - Section 6. Data analysis: TBD
+- **15:00: 30 minute break**
   - Section 7. Visualization: TBD
   - Section 8. Metadata: TBD
-- **15:30: 15 minute break**
   - ~Section 9. Publishing: TBD~
   - Section 10. Remote data: TBD
   - Section 11. Emerging technology and trends: @tomkralidis
