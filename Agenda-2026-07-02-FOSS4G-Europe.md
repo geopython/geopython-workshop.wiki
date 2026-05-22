@@ -60,4 +60,5 @@ Doing Geospatial in Python workshop team FOSS4G Europe 2026
 - Tom
 - Just
 - Paul
+- Seth
 - TBD
