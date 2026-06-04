@@ -15,7 +15,7 @@ Date/time/Location: [2026-07-02, 09:00-13:00 (Europe/Bucharest), Room A12](https
   - Section 5. Raster data: @pvgenuchten
   - Section 6. Data analysis: TBD
   - Section 7. Visualization: @pvgenuchten
-  - Section 8. Metadata: TBD
+  - Section 8. Metadata: @tomkralidis
 - **12:00: 10 minute break**
 - 12:10
   - ~Section 9. Publishing: TBD~
