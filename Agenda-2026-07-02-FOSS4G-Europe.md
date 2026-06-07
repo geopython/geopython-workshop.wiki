@@ -9,7 +9,7 @@ Date/time/Location: [2026-07-02, 09:00-13:00 (Europe/Bucharest), Room A12](https
   - Section 1. Introduction: @tomkralidis et. al.
   - Section 2. Geometry: TBD
   - Section 3. Projections: @pvgenuchten
-  - Section 4. Vector data: TBD
+  - Section 4. Vector data: @geographika
 - **10:45: 15 minute break**
 - 11:00
   - Section 5. Raster data: @pvgenuchten
