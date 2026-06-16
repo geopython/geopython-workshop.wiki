@@ -7,20 +7,20 @@ Date/time/Location: [2026-07-02, 09:00-13:00 (Europe/Bucharest), Room A12](https
 - 9:05: workshop setup (Docker, workshop download)
 - 9:25:
   - Section 1. Introduction: @tomkralidis et. al.
-  - Section 2. Geometry: TBD
+  - Section 2. Geometry: @justb4
   - Section 3. Projections: @pvgenuchten
   - Section 4. Vector data: @geographika
 - **10:45: 15 minute break**
 - 11:00
   - Section 5. Raster data: @pvgenuchten
-  - Section 6. Data analysis: TBD
+  - Section 6. Data analysis: @justb4
   - Section 7. Visualization: @pvgenuchten
   - Section 8. Metadata: @tomkralidis
 - **12:00: 10 minute break**
 - 12:10
   - ~Section 9. Publishing: TBD~
   - Section 10. Remote data: @geographika
-  - Section 11. Emerging technology and trends: TBD
+  - Section 11. Emerging technology and trends: @justb4
   - Section 12. Conclusion: @tomkralidis et. al.
 - **13:00: close**
 
