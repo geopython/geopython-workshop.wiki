@@ -19,7 +19,7 @@ Date/time/Location: [2026-08-31, 10:00-13:00 (Asia/Tokyo), Room 703](https://tal
 - **12:00: 10 minute break**
 - 12:10
   - ~Section 9. Publishing: TBD~
-  - Section 10. Remote data: TBD
+  - ~Section 10. Remote data: TBD~
   - Section 11. Emerging technology and trends: @tomkralidis
   - Section 12. Conclusion: @tomkralidis et. al.
 - **13:00: close**
