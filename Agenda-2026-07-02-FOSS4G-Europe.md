@@ -20,7 +20,7 @@ Date/time/Location: [2026-07-02, 09:00-13:00 (Europe/Bucharest), Room A12](https
 - 12:10
   - ~Section 9. Publishing: TBD~
   - Section 10. Remote data: @geographika
-  - Section 11. Emerging technology and trends: @justb4
+  - ~Section 11. Emerging technology and trends: @justb4~
   - Section 12. Conclusion: @tomkralidis et. al.
 - **13:00: close**
 
