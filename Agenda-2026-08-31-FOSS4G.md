@@ -51,6 +51,8 @@ cd workshop
 docker compose pull
 ```
 
+Note that you can also use GitHub Codespaces as an alternative option.  More information on GitHub Codespaces can be found at https://github.com/geopython/geopython-workshop/blob/master/web/docs/index.md#github-codespaces
+
 Thank you and see you at the workshop!
 
 Doing Geospatial in Python workshop team FOSS4G 2026
