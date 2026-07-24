@@ -62,4 +62,6 @@ Doing Geospatial in Python workshop team FOSS4G 2026
 - Tom
 - Joana
 - Luis C
+- Luís S
+- Jorge
 - Ben
