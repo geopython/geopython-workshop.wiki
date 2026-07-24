@@ -9,7 +9,7 @@ Date/time/Location: [2026-08-31, 10:00-13:00 (Asia/Tokyo), Room 703](https://tal
   - Section 1. Introduction: @tomkralidis et. al.
   - Section 2. Geometry: TBD
   - Section 3. Projections: @ldesousa
-  - Section 4. Vector data: TBD
+  - Section 4. Vector data: @pascallike
 - **10:45: 15 minute break**
 - 11:00
   - Section 5. Raster data: @ldesousa
