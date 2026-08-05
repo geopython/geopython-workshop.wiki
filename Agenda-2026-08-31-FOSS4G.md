@@ -29,7 +29,7 @@ Date/time/Location: [2026-08-31, 10:00-13:00 (Asia/Tokyo), Room 703](https://tal
 
 Dear Doing Geospatial in Python workshop participant:
 
-Please see https://geopython.github.io/geopython-workshop for details on how to setup the workshop before you attend.  You are also invited to take part in the pre-workshop survey at https://sn80uo0zmbg.typeform.com/to/zDZhN8n1 in order for us to have a better idea of your background and workshop goals.
+Please see https://geopython.github.io/geopython-workshop for details on how to setup the workshop before you attend.  You are also invited to take part in the [pre-workshop survey](https://sn80uo0zmbg.typeform.com/to/zDZhN8n1) in order for us to have a better idea of your background and workshop goals.
 
 A Gitter channel exists at https://gitter.im/geopython/geopython-workshop for discussion and live support from the developers of the workshop.
 
