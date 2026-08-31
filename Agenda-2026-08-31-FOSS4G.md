@@ -7,11 +7,11 @@ Date/time/Location: [2026-08-31, 10:00-13:00 (Asia/Tokyo), Room 703](https://tal
 - 10:05: workshop setup (Docker, workshop download)
 - 10:25:
   - Section 1. Introduction: @tomkralidis et. al.
-  - Section 2. Geometry: @webb-ben
+  - Section 2. Geometry: ~@webb-ben~ @pascallike
   - Section 3. Projections: @ldesousa; @webb-ben
   - Section 4. Vector data: @pascallike; @ldesousa
-- **10:45: 15 minute break**
-- 11:00
+- **11:30: 15 minute break**
+- 11:45
   - Section 5. Raster data: @ldesousa
   - Section 6. Data analysis: @doublebyte1; @webb-ben
   - Section 7. Visualization: @doublebyte1
